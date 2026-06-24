@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(-45deg,#ff6b6b,#6c5ce7,#00cec9,#fdcb6e);
+            background-size:400% 400%;
+            animation:bg 10s ease infinite;
+        }
+
+        @keyframes bg{
+            0%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+            100%{background-position:0% 50%;}
+        }
+
+        .card{
+            width:700px;
+            text-align:center;
+            padding:50px;
+            background:rgba(255,255,255,0.15);
+            backdrop-filter:blur(15px);
+            border-radius:30px;
+            box-shadow:0 8px 32px rgba(0,0,0,0.3);
+            color:white;
+        }
+
+        h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        h2{
+            margin-bottom:15px;
+        }
+
+        p{
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:30px;
+            padding:15px 35px;
+            background:white;
+            color:#6c5ce7;
+            text-decoration:none;
+            border-radius:50px;
+            font-size:18px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform:scale(1.08);
+        }
+
+        .footer{
+            margin-top:30px;
+            font-size:15px;
+        }
+
+        .copyright{
+            margin-top:15px;
+            color:#f1f1f1;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>🎓 Welcome Admin</h1>
+
+    <h2>Student Management System</h2>
+
+    <p>
+        Welcome to the Administration Panel.
+        Manage student records, update information,
+        and maintain the system efficiently.
+    </p>
+
+    <a href="{% url 'add_student' %}" class="btn">
+        ➕ Enter Student Module
+    </a>
+
+    <div class="footer">
+        <p>✨ Thank You for Using Our System ✨</p>
+
+        <div class="copyright">
+            © 2026 Student Management System. All Rights Reserved.
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
